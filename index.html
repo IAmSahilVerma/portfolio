@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil Verma | AI & ML Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo">Sahil Verma</div>
+            <ul class="nav-links">
+                <li><a href=#about>About</a></li>
+                <li><a href=#projects>Projects</a></li>
+                <li><a href=#skills>Skills</a></li>
+                <li><a href=#contact>Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">Hi, I'm</p>
+            <h1 class="hero-name">Sahil Verma</h1>
+            <h2 class="hero-title">AI & ML Engineer</h2>
+            <p class="hero-tagline">
+                I build intelligent systems - from LLMs and RAG pipelines
+                to computer vision and end-to-end ML systems.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#content" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I'm an AI & ML Engineer based in Hull, UK, with an MSc in Artificial
+                    Intelligence and Data Science (Distinction) from the University of Hull.
+                    I have three years of production software engineering experience and a 
+                    background in Mechanical Engineering.
+                </p>
+                <p>
+                    I'm passionate about building end-to-end intelligent systems - from
+                    fine-tuning LLMs and building RAG pipelines to deploying cloud-native 
+                    ML APIs on AWS. I'm currently open to AI/ML and Data Science roles across the UK.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!--PROJECTS-->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>RAG vs Fine-Tuning Showdown</h3>
+                    <p>End-to-end comparison of RAG and QLoRA fine-tuning on ArXiv ML papers using Phi-2. Fine-tuning achieved 0.0386 ROUGE-1 and 0.849 BERTScore F1. Includes an interactive Gradio demo with side-by-side outputs.</p>
+                    <div class="project-tags">
+                        <span>PyTorch</span><span>QLoRA</span><span>RAG</span><span>ChromaDB</span><span>MLflow</span>
+                    </div>
+                    <a href="#" class="btn btn-small">GitHub</a>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Insurance Claims Fraud Detection</h3>
+                    <p>End-to-end ML and LLM system for real-time fraud detection. LightGBM classifier with SHAP explainability, an LLM agent for structured risk assessments, and ChromaDB for semantic retrieval of fraud rules.</p>
+                    <div class="project-tags">
+                        <span>LightGBM</span><span>SHAP</span><span>GPT-4</span><span>ChromaDB</span><span>Docker</span>
+                    </div>
+                    <a href="#" class="btn btn-small">GitHub</a>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Customer Churn Prediction SaaS</h3>
+                    <p>Full ML system with FastAPI model serving, /predict, /metrics and /health endpoints, Pydantic validation, and Docker deployment. Models tracked with MLflow across Logistic Regression, XGBoost, and PyTorch MLP.</p>
+                    <div class="project-tags">
+                        <span>FastAPI</span><span>XGBoost</span><span>PyTorch</span><span>MLflow</span><span>Docker</span>
+                    </div>
+                    <a href="#" class="btn btn-small">GitHub</a>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Galaxy Stellar Mass Estimation</h3>
+                    <p>Transfer learning on 900,000+ galaxy records from SDSS DR17. Achieved a 67% accuracy improvement over comparable studies using GBDT feature importance and Isolation Forest outlier detection.</p>
+                    <div class="project-tags">
+                        <span>Transfer Learning</span><span>XGBoost</span><span>Scikit-learn</span><span>Astronomy</span>
+                    </div>
+                    <a href="#" class="btn btn-small">GitHub</a>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Kidney Cancer Detection</h3>
+                    <p>Deep learning model for kidney CT scan cancer detection achieving 98% accuracy. Full MLOps setup with CI/CD pipelines, experiment tracking via MLflow and DagsHub, and model monitoring.</p>
+                    <div class="project-tags">
+                        <span>TensorFlow</span><span>MLflow</span><span>DagsHub</span><span>CI/CD</span>
+                    </div>
+                    <a href="#" class="btn btn-small">GitHub</a>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Mental Illness Classification (NLP)</h3>
+                    <p>NLP classification across 7 architectures including LSTM, Bi-LSTM, GRU, CNN, and Transformer models, achieving 76.55% accuracy on multiclass mental illness detection.</p>
+                    <div class="project-tags">
+                        <span>PyTorch</span><span>NLP</span><span>LSTM</span><span>Transformers</span>
+                    </div>
+                    <a href="#" class="btn btn-small">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>ML & AI</h3>
+            <ul>
+              <li>PyTorch, Scikit-learn</li>
+              <li>LLMs, RAG, Fine-tuning (QLoRA)</li>
+              <li>Computer Vision, NLP</li>
+              <li>MLflow, LlamaIndex</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Cloud & DevOps</h3>
+            <ul>
+              <li>AWS (Lambda, ECR, S3, API Gateway)</li>
+              <li>Docker, GitHub Actions</li>
+              <li>CI/CD Pipelines</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Languages & Frameworks</h3>
+            <ul>
+              <li>Python, SQL</li>
+              <li>FastAPI, Gradio</li>
+              <li>HTML, CSS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-subtitle">I'm currently open to AI/ML and Data Science opportunities across the UK.</p>
+        <div class="contact-links">
+          <a href="mailto:sahilverma2399@email.com" class="btn btn-primary">Email Me</a>
+          <a href="https://github.com/IAmSahilVerma" target="_blank" class="btn btn-secondary">GitHub</a>
+          <a href="https://linkedin.com/in/sahilverma2399" target="_blank" class="btn btn-secondary">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Sahil Verma. Built from scratch.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
